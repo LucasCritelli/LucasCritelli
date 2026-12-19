@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,50:0D47A1,100:00B4D8&height=190&section=header&text=Cybersecurity%20Labs&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Blue%20Team%20%7C%20SOC%20Analysis%20%7C%20Security%20Research&descAlignY=60&descSize=15" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,50:0D47A1,100:00B4D8&height=190&section=header&text=Lucas%20Critelli&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Blue%20Team%20%7C%20SOC%20Analysis%20%7C%20Security%20Research&descAlignY=60&descSize=15" width="100%" />
 
 # Lucas Critelli
 
@@ -98,34 +98,6 @@ My GitHub is where I document practical exercises, technical research, and secur
 - Network traffic analysis
 - Python for cybersecurity
 - Incident response workflows
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00B4D8&icon_color=00B4D8&text_color=FFFFFF" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00B4D8&text_color=FFFFFF" />
-
-<img width="70%" src="https://streak-stats.demolab.com?user=SEU_USUARIO&theme=tokyonight&hide_border=true&background=0D1117&ring=00B4D8&fire=00B4D8&currStreakLabel=00B4D8" />
-
-</div>
-
----
-
-## ⚡ My Philosophy
-
-> "Security is not a product, but a continuous process of learning, investigation, and improvement."
-
-I am committed to developing practical skills, understanding real-world threats, and building a strong foundation in cybersecurity.
-
----
-
-<div align="center">
-
-### Let's connect and learn together.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:0D47A1,100:07111F&height=100&section=footer" width="100%" />
 
