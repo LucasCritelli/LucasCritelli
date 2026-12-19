@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,50:0D47A1,100:00B4D8&height=190&section=header&text=Lucas%20Critelli&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Blue%20Team%20%7C%20SOC%20Analysis%20%7C%20Security%20Research&descAlignY=60&descSize=15" width="100%" />
-
-#Cybersecurity Labs & Projects
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,50:0D47A1,100:00B4D8&height=190&section=header&text=Lucas%20Critelli&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Cybersecurity Labs%20and%20%Projects&descAlignY=60&descSize=15" width="100%" />
 
 <br>
 
