@@ -2,11 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,50:0D47A1,100:00B4D8&height=190&section=header&text=Lucas%20Critelli&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Blue%20Team%20%7C%20SOC%20Analysis%20%7C%20Security%20Research&descAlignY=60&descSize=15" width="100%" />
 
-# Lucas Critelli
-
-### SOC Analyst L1 | Blue Team | Cybersecurity
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&width=600&lines=Exploring+Cybersecurity;Building+Hands-on+Security+Labs;Learning+SIEM+%26+Threat+Detection;Documenting+My+Technical+Journey" />
+#Cybersecurity Labs & Projects
 
 <br>
 
