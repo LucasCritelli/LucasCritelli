@@ -4,8 +4,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A14,50:123D2B,100:237A50&height=190&section=header&text=Lucas%20Critelli&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=My%20Cybersecurity%20Labs%20and%20Projects&descAlignY=60&descSize=15" width="100%" />
 </p>
 
-<br>
-
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LucasCritelli)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/lucascritelli)
 
