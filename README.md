@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07111F,50:0D47A1,100:00B4D8&height=190&section=header&text=Lucas%20Critelli&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Cybersecurity Labs%20and%20%Projects&descAlignY=60&descSize=15" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A14,50:123D2B,100:237A50&height=190&section=header&text=Lucas%20Critelli&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Cybersecurity%20Labs%20%26%20Projects&descAlignY=60&descSize=15" width="100%" />
 
 <br>
 
