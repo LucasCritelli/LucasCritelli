@@ -1,21 +1,21 @@
 <div align="center">
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A14,50:123D2B,100:237A50&height=190&section=header&text=Lucas%20Critelli&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Cybersecurity%20Labs%20and%20Projects&descAlignY=60&descSize=15" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A14,50:123D2B,100:237A50&height=190&section=header&text=Lucas%20Critelli&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=My%20Cybersecurity%20Labs%20and%20Projects&descAlignY=60&descSize=15" width="100%" />
 </p>
 
 <br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SEU_USUARIO)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/SEU_LINKEDIN)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LucasCritelli)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/lucascritelli)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-I'm an aspiring cybersecurity professional focused on understanding how systems, networks, and security operations work in real-world environments.
+I'm aspiring cybersecurity professional focused on understanding how systems, networks, and security operations work in real-world environments.
 
 My current interests include:
 
@@ -31,20 +31,20 @@ I believe in learning through practical experience, building independent labs, d
 
 ---
 
-## 🎯 Current Focus
+## Current Focus
 
 | Area | Focus |
 |---|---|
-| 🔵 Blue Team | Defensive security and monitoring |
-| 🔍 SIEM | Log analysis and security alerts |
-| 🛡️ SOC | Security operations and investigations |
-| 🌐 Network Security | Traffic analysis and network monitoring |
-| 🐧 Linux | System administration and security |
-| 🐍 Python | Automation and security scripting |
+| Blue Team | Defensive security and monitoring |
+| SIEM | Log analysis and security alerts |
+| SOC | Security operations and investigations |
+| Network Security | Traffic analysis and network monitoring |
+| Linux | System administration and security |
+| Python | Automation and security scripting |
 
 ---
 
-## 🧰 Technologies & Tools
+## Technologies & Tools
 
 ### Security Operations & SIEM
 
@@ -64,37 +64,25 @@ I believe in learning through practical experience, building independent labs, d
 ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![Windows](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=windows&logoColor=white)
 
 ---
 
-## 🧪 Cybersecurity Labs & Projects
+## Labs & Projects
 
 My GitHub is where I document practical exercises, technical research, and security experiments.
 
 | Project | Description |
 |---|---|
-| 🔎 SOC Investigation Labs | Security event investigation and analysis |
-| 📊 SIEM Detection Rules | Detection logic and alert development |
-| 🌐 Network Analysis | Network traffic inspection and analysis |
-| 🛡️ Incident Response | Incident investigation and documentation |
-| 🐍 Security Automation | Python scripts for security tasks |
-| 🔐 Web Security Labs | Authorized web application security testing |
+| SOC Investigation Labs | Security event investigation and analysis |
+| SIEM Detection Rules | Detection logic and alert development |
+| Network Analysis | Network traffic inspection and analysis |
+| Incident Response | Incident investigation and documentation |
+| Security Automation | Python scripts for security tasks |
+| Web Security Labs | Authorized web application security testing |
 
 *Projects will be published as they are developed and documented.*
 
----
-
-## 📚 Currently Learning
-
-- SIEM architecture and log correlation
-- Windows Event Logs and Sysmon
-- MITRE ATT&CK Framework
-- Threat hunting methodologies
-- Network traffic analysis
-- Python for cybersecurity
-- Incident response workflows
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:0D47A1,100:07111F&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A14,50:123D2B,100:237A50&height=100&section=footer" width="100%" />
 
 </div>
